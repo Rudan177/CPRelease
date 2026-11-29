@@ -5,7 +5,7 @@ ConcertPlay 是一个本地优先的跨平台音乐播放与下载客户端，�
 - **应用名**：ConcertPlay
 - **简称**：CPD
 - **开发者**：ByRUDAN
-- **当前版本**：`0.1.56`（`0.1.56:01-BS68`）
+- **当前版本**：`0.1.57`（`0.1.57:01-BS69`）
 
 ## 功能
 
@@ -28,16 +28,16 @@ ConcertPlay 是一个本地优先的跨平台音乐播放与下载客户端，�
 
 > 在线播放与下载依赖内置解析网关；桌面端打开「本地网关」后，浏览器与局域网设备也可借用这台电脑的网关密钥。
 
-## 当前版本产物（v0.1.56）
+## 当前版本产物（v0.1.57）
 
 安装包统一发布在 [Releases](https://github.com/Rudan177/CPRelease/releases/latest)，仓库不再提交二进制文件。
 
 | 平台 | 文件 | 安装方式 |
 |---|---|---|
-| Linux | `concertplay_0.1.56_amd64.deb` | `sudo apt install ./concertplay_0.1.56_amd64.deb` |
-| Linux | `ConcertPlay-0.1.56-x86_64.AppImage` | `chmod +x ConcertPlay-0.1.56-x86_64.AppImage && ./ConcertPlay-0.1.56-x86_64.AppImage` |
-| Android | `ConcertPlay-0.1.56-arm64-v8a.apk` | `adb install -r ConcertPlay-0.1.56-arm64-v8a.apk` |
-| Android | `ConcertPlay-0.1.56-universal.apk`（通用，含全部 ABI） | `adb install -r ConcertPlay-0.1.56-universal.apk` |
+| Linux | `concertplay_0.1.57_amd64.deb` | `sudo apt install ./concertplay_0.1.57_amd64.deb` |
+| Linux | `ConcertPlay-0.1.57-x86_64.AppImage` | `chmod +x ConcertPlay-0.1.57-x86_64.AppImage && ./ConcertPlay-0.1.57-x86_64.AppImage` |
+| Android | `ConcertPlay-0.1.57-arm64-v8a.apk` | `adb install -r ConcertPlay-0.1.57-arm64-v8a.apk` |
+| Android | `ConcertPlay-0.1.57-universal.apk`（通用，含全部 ABI） | `adb install -r ConcertPlay-0.1.57-universal.apk` |
 | Web | [rudan177.github.io/CPRelease](https://rudan177.github.io/CPRelease/) | 浏览器直接打开 |
 
 > 已知问题：0.1.44 起 Android 签名证书发生变更，仍在使用 0.1.43 及更早版本的用户暂时无法直接覆盖升级到新版。请勿卸载应用（卸载会丢失本地数据），请等待后续兼容版本。
@@ -67,10 +67,10 @@ ConcertPlay 是一个本地优先的跨平台音乐播放与下载客户端，�
 ## 校验
 
 ```
-82b59be0e4762b0fddae036297196f4fcfe83bc777dc5309c6fe82cbc1a426d7  concertplay_0.1.56_amd64.deb
-d49bdd2915f0dd0abcc36e2348f39b1a93676207d623c89e55884e41538ee7dc  ConcertPlay-0.1.56-x86_64.AppImage
-a630580eedac918e6de556f8e06cfda16b532afad953e6688f90c3092ff5730a  ConcertPlay-0.1.56-universal.apk
-ee1a0f948593c1dc0c0d41b20944e65b92f602744d4698278c35822fe47bd95f  ConcertPlay-0.1.56-arm64-v8a.apk
+c56d3b0628868d5456e176f9c4821f6df1bb9b91609142818834020be0e81a5f  concertplay_0.1.57_amd64.deb
+eba3524c5cf260eb9fb0eeee022ae8c0316ce5b2b57f77ea70641df1edafac73  ConcertPlay-0.1.57-x86_64.AppImage
+22c3c6bff39c85f350fdf6be1040a3941f64a4045a85bd93ae755b26dd91b0b6  ConcertPlay-0.1.57-universal.apk
+63775c5fea9b59c0ebc5893942e7ef0fb6860145591f888fd341d3320c47a4e4  ConcertPlay-0.1.57-arm64-v8a.apk
 ```
 
 校验命令：`sha256sum -c`（Linux）/ `Get-FileHash`（Windows）
