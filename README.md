@@ -5,12 +5,12 @@ ConcertPlay 是一个本地优先的跨平台音乐播放与下载客户端，�
 - **应用名**：ConcertPlay
 - **简称**：CPD
 - **开发者**：ByRUDAN
-- **当前版本**：`0.1.52`（`0.1.52:01-BS64`）
+- **当前版本**：`0.1.56`（`0.1.56:01-BS68`）
 
 ## 功能
 
 - 单曲：粘贴链接或搜索，识别封面与标题后直接播放或下载；搜索支持歌曲 / 专辑 / 歌手切换
-- 歌单：导入网易云 / QQ 音乐歌单，或新建 ConcertPlay 自建歌单；支持改名、简介、自定义封面与移除曲目，外部歌单可整单转为自建歌单；支持全部歌单备份导出与导入（封面随备份迁移）；新增歌曲置顶，歌曲侧滑可直接加入歌单或删除；支持从设备导入本地音乐并放入「本地音乐」歌单
+- 歌单：导入网易云 / QQ 音乐歌单，或新建 ConcertPlay 自建歌单；支持改名、简介、自定义封面与移除曲目，外部歌单可整单转为自建歌单；支持全部歌单备份导出与导入（封面随备份迁移）；新增歌曲置顶，歌曲侧滑可直接加入歌单或删除；支持从设备导入本地音乐（可整文件夹批量导入）并放入「本地音乐」歌单
 - 播放：队列、随机、循环、音量、音质选择；在线音频边播边加载，切换音质会重新解析；高码率解析失败自动降档；可选听歌缓存（手动开启、可设上限）；「关于」内置检查更新与彩蛋；Android 可选是否与其他应用同时播放（关闭时独占声音）；播控面板从底部迷你条展开；全屏歌词页支持自动高亮滚动与点击跳转；导入的本地音乐与下载歌曲可直接读取同目录 `.lrc` 歌词
 - 下载：进行中 / 已完成 / 失败统计、下载历史（最近 500 条）、终端日志面板；失败自动重试（最多 3 次）；歌单 / 专辑可下载到独立子文件夹
 - 元数据：写入 MP3（ID3v2.3）与 FLAC（Vorbis Comment）标签，支持内嵌封面 / 歌词
@@ -28,16 +28,16 @@ ConcertPlay 是一个本地优先的跨平台音乐播放与下载客户端，�
 
 > 在线播放与下载依赖内置解析网关；桌面端打开「本地网关」后，浏览器与局域网设备也可借用这台电脑的网关密钥。
 
-## 当前版本产物（v0.1.52）
+## 当前版本产物（v0.1.56）
 
 安装包统一发布在 [Releases](https://github.com/Rudan177/CPRelease/releases/latest)，仓库不再提交二进制文件。
 
 | 平台 | 文件 | 安装方式 |
 |---|---|---|
-| Linux | `concertplay_0.1.52_amd64.deb` | `sudo apt install ./concertplay_0.1.52_amd64.deb` |
-| Linux | `ConcertPlay-0.1.52-x86_64.AppImage` | `chmod +x ConcertPlay-0.1.52-x86_64.AppImage && ./ConcertPlay-0.1.52-x86_64.AppImage` |
-| Android | `ConcertPlay-0.1.52-arm64-v8a.apk` | `adb install -r ConcertPlay-0.1.52-arm64-v8a.apk` |
-| Android | `ConcertPlay-0.1.52-universal.apk`（通用，含全部 ABI） | `adb install -r ConcertPlay-0.1.52-universal.apk` |
+| Linux | `concertplay_0.1.56_amd64.deb` | `sudo apt install ./concertplay_0.1.56_amd64.deb` |
+| Linux | `ConcertPlay-0.1.56-x86_64.AppImage` | `chmod +x ConcertPlay-0.1.56-x86_64.AppImage && ./ConcertPlay-0.1.56-x86_64.AppImage` |
+| Android | `ConcertPlay-0.1.56-arm64-v8a.apk` | `adb install -r ConcertPlay-0.1.56-arm64-v8a.apk` |
+| Android | `ConcertPlay-0.1.56-universal.apk`（通用，含全部 ABI） | `adb install -r ConcertPlay-0.1.56-universal.apk` |
 | Web | [rudan177.github.io/CPRelease](https://rudan177.github.io/CPRelease/) | 浏览器直接打开 |
 
 > 已知问题：0.1.44 起 Android 签名证书发生变更，仍在使用 0.1.43 及更早版本的用户暂时无法直接覆盖升级到新版。请勿卸载应用（卸载会丢失本地数据），请等待后续兼容版本。
@@ -67,10 +67,10 @@ ConcertPlay 是一个本地优先的跨平台音乐播放与下载客户端，�
 ## 校验
 
 ```
-550df28910e1b7b38641650b76d46202f599bfca7488dc8f57130972da0923c1  concertplay_0.1.52_amd64.deb
-20b0305357a85713d55127be393300b117aa4400b1079a4c1635412ea812e2e2  ConcertPlay-0.1.52-x86_64.AppImage
-8fd841c1e529b3cf6faae6c2476e0de081747d626e1a8ebf7c2375e389555e5a  ConcertPlay-0.1.52-universal.apk
-d31581844b1cf74a5497d2a92edbd2250b05dce846a3728de240dda6ad6af264  ConcertPlay-0.1.52-arm64-v8a.apk
+82b59be0e4762b0fddae036297196f4fcfe83bc777dc5309c6fe82cbc1a426d7  concertplay_0.1.56_amd64.deb
+d49bdd2915f0dd0abcc36e2348f39b1a93676207d623c89e55884e41538ee7dc  ConcertPlay-0.1.56-x86_64.AppImage
+a630580eedac918e6de556f8e06cfda16b532afad953e6688f90c3092ff5730a  ConcertPlay-0.1.56-universal.apk
+ee1a0f948593c1dc0c0d41b20944e65b92f602744d4698278c35822fe47bd95f  ConcertPlay-0.1.56-arm64-v8a.apk
 ```
 
 校验命令：`sha256sum -c`（Linux）/ `Get-FileHash`（Windows）
