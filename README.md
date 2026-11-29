@@ -5,7 +5,7 @@ ConcertPlay 是一个本地优先的跨平台音乐播放与下载客户端，�
 - **应用名**：ConcertPlay
 - **简称**：CPD
 - **开发者**：ByRUDAN
-- **当前版本**：`0.2.0`（`0.2.0:01-BS73`）
+- **当前版本**：`0.2.0`（`0.2.0:01-BS74`）
 
 ## 功能
 
@@ -67,10 +67,10 @@ ConcertPlay 是一个本地优先的跨平台音乐播放与下载客户端，�
 ## 校验
 
 ```
-fdb3b040ade8b3176c38563ec4e0b54b2a28459df6d8a94a003547ca927cb430  concertplay_0.2.0_amd64.deb
-1835b764fcec3bd5b36b38c2fdc8b6afd06ef1a615185403bc8e055a5475979e  ConcertPlay-0.2.0-x86_64.AppImage
-593e0e49a0ef91e411a35b3dcee45f58a8b134c1df63dc1d7e51c6a66017b10a  ConcertPlay-0.2.0-universal.apk
-dc2908b1677706f6f190dca30c8c79d67f799d3782958674d1d29b128a7ca980  ConcertPlay-0.2.0-arm64-v8a.apk
+b15c85f9488a1c5b5d80bec817cbf98cadcd16225103cf3bda3c1af0e73ace27  concertplay_0.2.0_amd64.deb
+c07bf478761e6481c2c9b4b4cdd2c66ea77aa87fe0f6b16467cb10840c14c30b  ConcertPlay-0.2.0-x86_64.AppImage
+17c471430399fbede2ea1107f7eb0639b4c77ab0c9082c2944e2a71cdc9dc53c  ConcertPlay-0.2.0-universal.apk
+f00ebc845e2d626e0a55cbd3637685f2ce04e11b57cedbdc6238cc275cea93e8  ConcertPlay-0.2.0-arm64-v8a.apk
 ```
 
 校验命令：`sha256sum -c`（Linux）/ `Get-FileHash`（Windows）
