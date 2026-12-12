@@ -1,4 +1,4 @@
-b15c85f9488a1c5b5d80bec817cbf98cadcd16225103cf3bda3c1af0e73ace27  concertplay_0.2.0_amd64.deb
-c07bf478761e6481c2c9b4b4cdd2c66ea77aa87fe0f6b16467cb10840c14c30b  ConcertPlay-0.2.0-x86_64.AppImage
-17c471430399fbede2ea1107f7eb0639b4c77ab0c9082c2944e2a71cdc9dc53c  ConcertPlay-0.2.0-universal.apk
-f00ebc845e2d626e0a55cbd3637685f2ce04e11b57cedbdc6238cc275cea93e8  ConcertPlay-0.2.0-arm64-v8a.apk
+9300b475171d11e5627052c7fc358734e339b4eb298280c259d589184dc5c177  concertplay_0.2.1_amd64.deb
+0bb2d9ff44ec3d7252dc25cbc27da29fdf451d8f08c9ae76649a107126095450  ConcertPlay-0.2.1-x86_64.AppImage
+01e9b841bbf7b0b1bc63ba1fec896925c396af3c4831e8d8b8f37d0f277f02ab  ConcertPlay-0.2.1-universal.apk
+3930dab657ee031e5a54ee812c496bab326fe047fe039c609dbaf367cf0daf20  ConcertPlay-0.2.1-arm64-v8a.apk
